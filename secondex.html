@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 20px;
+    }
+    .container{
+        max-width: 1000px;
+        margin: 0 auto;
+        display: flex;
+        gap: 20px;
+        text-align: justify;
+    }
+    .main{
+        flex: 3;
+    }
+    .sidebar {
+        flex: 1;
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    p {
+        line-height: 1.6;
+        color: #333;
+    }
+    .card {
+        background: #dce6f1;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        overflow: hidden;
+    }
+
+    .card-header {
+        background: #4a657d;
+        color: white;
+        padding: 10px;
+        font-weight: bold;
+    }
+
+    .card-item {
+        padding: 10px;
+        border-top: 1px solid rgba(0,0,0,0.1);
+        color: #2c3e50;
+    }
+
+    .card-item:first-child {
+        border-top: none;
+    }
+
+    @media (min-width: 600px) and (max-width: 800px){
+        .container{
+            flex-direction: column;
+        }
+        .sidebar {
+            display: flex;
+            gap: 20px;
+        }
+        .card {
+            flex: 1;
+        }
+    }
+    @media (width < 600px){
+        .container{
+            flex-direction: column;
+        }
+        .sidebar{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .card{
+            flex: 1;
+        }
+    }
+
+
+</style>
+<body>
+    <div class="container">
+        <div class="main">
+            <h2>Introducion</h2>
+            <p>
+                Lorem ipsum dolor sit amet.
+                Quisquam laboriosam velit totam suscipit!
+                Exercitationem officiis voluptas quidem molestiae.
+                Voluptas, delectus! Veniam, quo voluptatibus?
+                Dolores pariatur cupiditate placeat minus.
+                Temporibus nulla quia commodi corporis?
+                Vitae obcaecati dicta optio facere?
+                Quisquam, libero! Ipsa, ad eaque.
+                Repellendus temporibus error suscipit quas!
+                Magnam doloremque porro facere incidunt.
+                Animi iste harum incidunt ad?
+                Dicta repellendus odio odit debitis.
+                Exercitationem consectetur possimus magni ipsum?
+                Magnam veniam vero nostrum voluptates.
+                Iste modi inventore libero tenetur?
+                At nesciunt amet incidunt quisquam?
+                Expedita possimus enim quaerat aperiam!
+                Illum reiciendis eveniet ipsam tempore?
+                Sunt, alias. Temporibus, iure qui?
+                Illum aliquam ea fuga dignissimos?  
+            </p>
+            <h3>Additional Information</h3>
+            <p> Lorem ipsum dolor sit amet.
+                Quisquam laboriosam velit totam suscipit!
+                Exercitationem officiis voluptas quidem molestiae.
+                Voluptas, delectus! Veniam, quo voluptatibus?
+                Dolores pariatur cupiditate placeat minus.
+                Temporibus nulla quia commodi corporis?
+                Vitae obcaecati dicta optio facere?
+                Quisquam, libero! Ipsa, ad eaque.
+                Repellendus temporibus error suscipit quas!
+                Magnam doloremque porro facere incidunt.
+                Animi iste harum incidunt ad?
+                Dicta repellendus odio odit debitis.
+                Exercitationem consectetur possimus magni ipsum?
+                Magnam veniam vero nostrum voluptates.
+                Iste modi inventore libero tenetur?
+                At nesciunt amet incidunt quisquam?
+                Expedita possimus enim quaerat aperiam!
+                Illum reiciendis eveniet ipsam tempore?
+                Sunt, alias. Temporibus, iure qui?
+                Illum aliquam ea fuga dignissimos?  
+            </p>
+        </div>
+        <div class="sidebar">
+            <div class="card">
+                <div class="card-header">Actions</div>
+                <div class="card-item">Integer ut magna cursus eros</div>
+                <div class="card-item">Fusce imperdiet sapien a sem</div>
+                <div class="card-item">Sed ac ligula in neque tincidunt</div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">Plans</div>
+                <div class="card-item">Morbi at diam suscipit mauris</div>
+                <div class="card-item">Donec vel odio malesuada</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

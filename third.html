@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Article Header</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .header {
+        background-color: #0d5c57;
+        color: white;
+        padding: 40px 60px;
+    }
+
+    .breadcrumb {
+        font-size: 14px;
+        opacity: 0.8;
+        margin-bottom: 20px;
+    }
+
+    .title {
+        font-size: 42px;
+        font-weight: bold;
+        max-width: 700px;
+        line-height: 1.2;
+        margin-bottom: 30px;
+    }
+
+    .meta {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .author {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .avatar {
+        background-image: url(images/Рисунок1.png);
+        background-size: contain;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    }
+
+    .meta-item {
+        font-size: 14px;
+    }
+
+    .meta-item span {
+        display: block;
+        font-size: 12px;
+        opacity: 0.6;
+        margin-bottom: 3px;
+    }
+
+    /* Медиа-запрос для экранов < 600px */
+    @media (width < 600px) {
+        .header {
+            padding: 30px 20px;
+        }
+        
+        .title {
+            font-size: 32px;
+        }
+        
+        /* Решение на Flexbox + Position Absolute */
+        .meta {
+            position: relative;
+            padding-left: 90px;
+            gap: 20px 0;
+            align-items: flex-start;
+        }
+
+        /* Задаем всем блокам внутри .meta ширину 50%, чтобы они встали в 2 колонки */
+        .meta > div {
+            width: 50%;
+            box-sizing: border-box;
+        }
+
+        
+        .avatar {
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%); /* Идеальное центрирование по вертикали */
+            width: 70px;
+            height: 70px;
+        }
+
+        
+        .author {
+            display: block; 
+        }
+
+        
+        /* Updated (Обновлено) идет первым (Верхний левый) */
+        .meta > div:nth-child(4) { 
+            order: 1; 
+        }
+        
+        /* Author (Автор) идет вторым (Верхний правый) */
+        .author { 
+            order: 2; 
+        }
+        
+        /* Comments (Комментарии) идет третьим (Нижний левый) */
+        .meta > div:nth-child(2) { 
+            order: 3; 
+        }
+        
+        /* Published (Опубликовано) идет четвертым (Нижний правый) */
+        .meta > div:nth-child(3) { 
+            order: 4; 
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="breadcrumb">Home / Articles /</div>
+
+    <div class="title">
+        The Difference Between Responsive and Adaptive Design
+    </div>
+
+    <div class="meta">
+        <div class="author">
+            <div class="avatar"></div>
+            <div class="meta-item">
+                <span>Author</span>
+                Geoff Graham
+            </div>
+        </div>
+
+        <div class="meta-item">
+            <span>49 Comments</span>
+            Go to comments
+        </div>
+
+        <div class="meta-item">
+            <span>Published</span>
+            Nov 11, 2018
+        </div>
+
+        <div class="meta-item">
+            <span>Updated</span>
+            Nov 17, 2018
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
